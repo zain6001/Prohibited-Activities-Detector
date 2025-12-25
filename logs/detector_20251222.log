@@ -1,0 +1,2 @@
+2025-12-22 22:58:41 - detector - INFO - Loading model from runs\train\cigarette_vape_detector\weights\best.pt
+2025-12-22 22:58:42 - detector - INFO - Detector initialized with confidence=0.5

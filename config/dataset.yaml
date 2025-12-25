@@ -1,0 +1,9 @@
+
+# Cigarette and Vape Detection Dataset
+path: C:\Users\zain\Desktop\pyprojects\Detect\dataset
+train: images
+val: images
+
+# Classes
+nc: 2
+names: ['cigarette', 'vape']

@@ -1,0 +1,8 @@
+2025-12-25 22:52:18 - detector - INFO - Loading model from runs\train\cigarette_vape_detector\weights\best.pt
+2025-12-25 22:52:18 - detector - INFO - Detector initialized with confidence=0.5
+2025-12-25 22:53:31 - detector - INFO - Loading model from runs\train\cigarette_vape_detector\weights\best.pt
+2025-12-25 22:53:32 - detector - INFO - Detector initialized with confidence=0.5
+2025-12-25 22:58:09 - detector - INFO - Loading model from runs\train\cigarette_vape_detector\weights\best.pt
+2025-12-25 22:58:09 - detector - INFO - Detector initialized with confidence=0.5
+2025-12-25 23:03:17 - detector - INFO - Loading model from runs\train\cigarette_vape_detector\weights\best.pt
+2025-12-25 23:03:17 - detector - INFO - Detector initialized with confidence=0.5

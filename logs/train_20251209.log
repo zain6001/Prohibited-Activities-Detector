@@ -1,0 +1,8 @@
+2025-12-09 09:33:41 - train - INFO - Starting training process...
+2025-12-09 09:33:41 - train - INFO - GPU Available: Quadro M1200
+2025-12-09 09:33:41 - train - INFO - CUDA Version: 12.1
+2025-12-09 09:33:41 - train - INFO - GPU Memory: 4.00 GB
+2025-12-09 09:33:41 - train - INFO - Model: yolov8n, Epochs: 100, Batch: 16
+2025-12-09 09:33:41 - train - INFO - Device setting from config: 0
+2025-12-09 09:33:42 - train - INFO - Dataset config created: config\dataset.yaml
+2025-12-09 09:33:42 - train - INFO - Loaded pretrained yolov8n model

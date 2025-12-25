@@ -1,0 +1,36 @@
+# Dataset configuration
+dataset:
+  path: dataset
+  train: images
+  val: images
+  nc: 2  # number of classes
+  names: ['cigarette', 'vape']  # class names
+
+# Model configuration
+model:
+  type: yolov8n  # yolov8n (nano), yolov8s (small), yolov8m (medium)
+  weights: null  # path to pretrained weights, null for COCO pretrained
+
+# Training configuration
+train:
+  epochs: 100
+  batch_size: 16
+  imgsz: 640
+  device: 0  # 0 for GPU (Quadro M1200), 'cpu' for CPU
+  patience: 50
+  save_period: 10
+
+# Detection configuration
+detect:
+  confidence: 0.5
+  iou_threshold: 0.45
+  max_det: 100
+  device: 0  # 0 for GPU (Quadro M1200), 'cpu' for CPU
+
+# Camera configuration
+camera:
+  source: 0  # 0 for default webcam
+  width: 1280
+  height: 720
+  fps: 30
+

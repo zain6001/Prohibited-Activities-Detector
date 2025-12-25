@@ -1,0 +1,40 @@
+2025-12-12 12:19:49 - live_detection - INFO - Starting detection application...
+2025-12-12 12:20:01 - live_detection - INFO - Input source: image
+2025-12-12 12:20:01 - live_detection - INFO - File: C:/Users/zain/Desktop/pyprojects/Detect/dataset/images/-12_jpg.rf.19b6fb5e71203018f0e9d43d5f8cf1b2.jpg
+2025-12-12 12:20:02 - live_detection - INFO - Processing image: C:/Users/zain/Desktop/pyprojects/Detect/dataset/images/-12_jpg.rf.19b6fb5e71203018f0e9d43d5f8cf1b2.jpg
+2025-12-12 12:20:07 - live_detection - INFO - Detection 1: vape (conf: 0.94)
+2025-12-12 12:20:07 - live_detection - INFO - Detection 2: vape (conf: 0.94)
+2025-12-12 12:20:07 - live_detection - INFO - Detection 3: vape (conf: 0.94)
+2025-12-12 12:20:07 - live_detection - INFO - Detection 4: vape (conf: 0.93)
+2025-12-12 12:27:35 - live_detection - INFO - Starting detection application...
+2025-12-12 12:27:47 - live_detection - INFO - Input source: image
+2025-12-12 12:27:47 - live_detection - INFO - File: C:/Users/zain/Desktop/pyprojects/Detect/dataset/images/-_3_jpg.rf.b2d9a793c9804501ab3f41a90b18cbc3.jpg
+2025-12-12 12:27:47 - live_detection - INFO - Processing image: C:/Users/zain/Desktop/pyprojects/Detect/dataset/images/-_3_jpg.rf.b2d9a793c9804501ab3f41a90b18cbc3.jpg
+2025-12-12 12:27:50 - live_detection - INFO - Detection 1: vape (conf: 0.91)
+2025-12-12 12:30:51 - live_detection - INFO - Starting detection application...
+2025-12-12 12:31:20 - live_detection - INFO - Input source: image
+2025-12-12 12:31:20 - live_detection - INFO - File: C:/Users/zain/Desktop/pyprojects/Detect/dataset/images/-_14_jpg.rf.babbf9aae7233b7685291624251fbd0f.jpg
+2025-12-12 12:31:20 - live_detection - INFO - Processing image: C:/Users/zain/Desktop/pyprojects/Detect/dataset/images/-_14_jpg.rf.babbf9aae7233b7685291624251fbd0f.jpg
+2025-12-12 12:31:21 - live_detection - INFO - Detection 1: vape (conf: 0.92)
+2025-12-12 14:50:00 - live_detection - INFO - Starting detection application...
+2025-12-12 14:50:43 - live_detection - INFO - Input source: image
+2025-12-12 14:50:43 - live_detection - INFO - File: C:/Users/zain/Desktop/pyprojects/Detect/dataset/images/-_12_jpg.rf.42cdc4c6f03ab83c6b3a48800d3c025e.jpg
+2025-12-12 14:50:43 - live_detection - INFO - Processing image: C:/Users/zain/Desktop/pyprojects/Detect/dataset/images/-_12_jpg.rf.42cdc4c6f03ab83c6b3a48800d3c025e.jpg
+2025-12-12 14:50:44 - live_detection - INFO - Detection 1: vape (conf: 0.91)
+2025-12-12 14:51:17 - live_detection - INFO - Application closed
+2025-12-12 14:52:20 - live_detection - INFO - Starting detection application...
+2025-12-12 14:52:56 - live_detection - INFO - Input source: image
+2025-12-12 14:52:56 - live_detection - INFO - File: C:/Users/zain/Desktop/pyprojects/Detect/dataset/images/-_57_jpg.rf.3ca6b4d061d9b1092593a375f0c8b101.jpg
+2025-12-12 14:52:56 - live_detection - INFO - Processing image: C:/Users/zain/Desktop/pyprojects/Detect/dataset/images/-_57_jpg.rf.3ca6b4d061d9b1092593a375f0c8b101.jpg
+2025-12-12 14:52:57 - live_detection - INFO - Detection 1: vape (conf: 0.87)
+2025-12-12 14:52:57 - live_detection - INFO - Detection 2: cigarette (conf: 0.87)
+2025-12-12 14:53:56 - live_detection - INFO - Starting detection application...
+2025-12-12 14:54:05 - live_detection - INFO - Input source: image
+2025-12-12 14:54:05 - live_detection - INFO - File: C:/Users/zain/Desktop/download (1).jpeg
+2025-12-12 14:54:05 - live_detection - INFO - Processing image: C:/Users/zain/Desktop/download (1).jpeg
+2025-12-12 14:54:06 - live_detection - INFO - No detections found
+2025-12-12 14:56:16 - live_detection - INFO - Starting detection application...
+2025-12-12 14:56:46 - live_detection - INFO - Input source: image
+2025-12-12 14:56:46 - live_detection - INFO - File: C:/Users/zain/Desktop/smoke (1).jpeg
+2025-12-12 14:56:46 - live_detection - INFO - Processing image: C:/Users/zain/Desktop/smoke (1).jpeg
+2025-12-12 14:56:46 - live_detection - INFO - No detections found

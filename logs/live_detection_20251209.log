@@ -1,0 +1,42 @@
+2025-12-09 09:36:42 - live_detection - INFO - Starting detection application...
+2025-12-09 09:36:42 - live_detection - INFO - Input source: webcam
+2025-12-09 09:36:49 - live_detection - INFO - Camera started successfully
+2025-12-09 09:36:49 - live_detection - INFO - Press 'q' to quit, 's' to save screenshot
+2025-12-09 09:36:58 - live_detection - INFO - Detection 1: cigarette (conf: 0.57)
+2025-12-09 09:37:17 - live_detection - INFO - Detection 1: vape (conf: 0.53)
+2025-12-09 09:37:18 - live_detection - INFO - Detection 1: vape (conf: 0.62)
+2025-12-09 09:37:18 - live_detection - INFO - Detection 1: vape (conf: 0.50)
+2025-12-09 09:37:25 - live_detection - INFO - Detection 1: cigarette (conf: 0.53)
+2025-12-09 09:37:25 - live_detection - INFO - Detection 1: cigarette (conf: 0.57)
+2025-12-09 09:37:25 - live_detection - INFO - Detection 1: cigarette (conf: 0.68)
+2025-12-09 09:37:25 - live_detection - INFO - Detection 1: cigarette (conf: 0.53)
+2025-12-09 09:37:25 - live_detection - INFO - Detection 1: cigarette (conf: 0.58)
+2025-12-09 09:37:25 - live_detection - INFO - Detection 1: cigarette (conf: 0.59)
+2025-12-09 09:37:25 - live_detection - INFO - Detection 1: cigarette (conf: 0.52)
+2025-12-09 09:37:26 - live_detection - INFO - Detection 1: cigarette (conf: 0.50)
+2025-12-09 09:37:28 - live_detection - INFO - Detection 1: cigarette (conf: 0.54)
+2025-12-09 09:37:40 - live_detection - INFO - Detection 1: cigarette (conf: 0.50)
+2025-12-09 09:37:48 - live_detection - INFO - Detection 1: cigarette (conf: 0.52)
+2025-12-09 09:37:55 - live_detection - INFO - Detection 1: cigarette (conf: 0.51)
+2025-12-09 09:37:55 - live_detection - INFO - Detection 1: cigarette (conf: 0.57)
+2025-12-09 09:37:56 - live_detection - INFO - Detection 1: cigarette (conf: 0.50)
+2025-12-09 09:37:56 - live_detection - INFO - Detection 1: cigarette (conf: 0.64)
+2025-12-09 09:38:03 - live_detection - INFO - Quit requested by user
+2025-12-09 09:38:03 - live_detection - INFO - Application closed
+2025-12-09 09:38:22 - live_detection - INFO - Starting detection application...
+2025-12-09 09:38:30 - live_detection - INFO - Input source: image
+2025-12-09 09:38:30 - live_detection - INFO - File/Folder: C:/Users/zain/Desktop/pyprojects/Detect/dataset/images/-_1_jpg.rf.011bfb3291f6a0c5c72d4c7f9b89b86a.jpg
+2025-12-09 09:38:30 - live_detection - INFO - Processing image: C:/Users/zain/Desktop/pyprojects/Detect/dataset/images/-_1_jpg.rf.011bfb3291f6a0c5c72d4c7f9b89b86a.jpg
+2025-12-09 09:38:30 - live_detection - INFO - Detection 1: vape (conf: 0.95)
+2025-12-09 09:38:59 - live_detection - INFO - Starting detection application...
+2025-12-09 09:39:17 - live_detection - INFO - Input source: image
+2025-12-09 09:39:17 - live_detection - INFO - File/Folder: C:/Users/zain/Desktop/pyprojects/Detect/dataset/images/-_412_jpg.rf.f27af1bc857e38a6f6555027830febed.jpg
+2025-12-09 09:39:17 - live_detection - INFO - Processing image: C:/Users/zain/Desktop/pyprojects/Detect/dataset/images/-_412_jpg.rf.f27af1bc857e38a6f6555027830febed.jpg
+2025-12-09 09:39:18 - live_detection - INFO - Detection 1: cigarette (conf: 0.92)
+2025-12-09 09:39:18 - live_detection - INFO - Detection 2: cigarette (conf: 0.90)
+2025-12-09 09:39:18 - live_detection - INFO - Detection 3: vape (conf: 0.64)
+2025-12-09 09:55:14 - live_detection - INFO - Starting detection application...
+2025-12-09 09:55:22 - live_detection - INFO - Input source: image
+2025-12-09 09:55:22 - live_detection - INFO - File: C:/Users/zain/Desktop/pyprojects/Detect/dataset/images/-_12_jpg.rf.42cdc4c6f03ab83c6b3a48800d3c025e.jpg
+2025-12-09 09:55:22 - live_detection - INFO - Processing image: C:/Users/zain/Desktop/pyprojects/Detect/dataset/images/-_12_jpg.rf.42cdc4c6f03ab83c6b3a48800d3c025e.jpg
+2025-12-09 09:55:23 - live_detection - INFO - Detection 1: vape (conf: 0.91)
